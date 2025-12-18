@@ -1,6 +1,6 @@
 # Steamworks FFI for Love2D
 
-This repository provides a legacy Steam API layer for Love2D games using FFI bindings. Originally developed by Ivan "2dengine" and discussed in the LÖVE forums, it is now maintained by groverburger solely for backwards compatibility with games like Vector Prospector.
+This repository provides a legacy Steam API layer for Love2D games using FFI bindings. Originally developed by Ivan "2dengine" and discussed in the LÖVE forums, it is now maintained by groverburger solely for backwards compatibility with games like [Vector Prospector](https://store.steampowered.com/app/1145950/Vector_Prospector/).
 
 ## Key Features
 
