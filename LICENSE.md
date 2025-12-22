@@ -1,5 +1,6 @@
 MIT License
 
+Copyright (c) 2021 2dengine
 Copyright (c) 2025 groverburger
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
